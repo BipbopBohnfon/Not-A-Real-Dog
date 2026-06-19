@@ -3,8 +3,8 @@
 A small image classifier that looks at a picture and decides whether it's a real dog, a drawing of a dog, or not a dog at all. It's a YOLOv8 Nano classification model trained with transfer learning, wrapped in a Streamlit app so you can upload a photo and get a verdict. Three classes: `real_dog`, `fake_dog`, and `not_dog`.
 
 <div style="display: flex; gap: 16px; align-items: flex-start;">
-  <img src="docs/realdog.png" alt="realdog" style="height: 600px; width: auto;" />
-  <img src="docs/fakedog.png" alt="fakedog" style="height: 600px; width: auto;" />
+  <img src="docs/realdog.png" alt="realdog" style="height: 300px; width: auto;" />
+  <img src="docs/fakedog.png" alt="fakedog" style="height: 300px; width: auto;" />
 </div>
 
 ## What this is and why it exists
