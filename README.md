@@ -5,6 +5,7 @@ A small image classifier that looks at a picture and decides whether it's a real
 <div style="display: flex; gap: 16px; align-items: flex-start;">
   <img src="docs/realdog.png" alt="realdog" style="height: 300px; width: auto;" />
   <img src="docs/fakedog.png" alt="fakedog" style="height: 300px; width: auto;" />
+  <img src="docs/notdog.png" alt="notdog" style="height: 300px; width: auto;" />
 </div>
 
 ## What this is and why it exists
