@@ -119,11 +119,18 @@ The honest read here is that 10 epochs already gets you most of the way, and pus
 
 The pre-generated benchmark plots are checked into the repo root:
 
-![Confusion matrix](docs/benchmark_confusion_matrix.png)
+<div align="center">
 
-![Metrics bar chart](docs/benchmark_metrics_bar.png)
+  <h3>Confusion Matrix</h3>
+  <img src="docs/benchmark_confusion_matrix.png" alt="Confusion matrix" style="height: auto; width: 600px;" />
 
-![ROC curve](docs/benchmark_roc_curve.png)
+  <h3>Metrics Bar Chart</h3>
+  <img src="docs/benchmark_metrics_bar.png" alt="Metrics bar chart" style="height: auto; width: 600px;" />
+
+  <h3>ROC Curve</h3>
+  <img src="docs/benchmark_roc_curve.png" alt="ROC curve" style="height: auto; width: 600px;" />
+
+</div>
 
 ## Known issues and limitations
 
